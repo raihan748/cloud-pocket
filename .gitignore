@@ -1,0 +1,29 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/cloud-pocket
+
+# Test artifacts
+*.test
+*.out
+coverage.html
+
+# Local data directories
+data/
+.cloudpocket_meta/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Teamwork metadata & handoff
+handoff.md
+.agents/
